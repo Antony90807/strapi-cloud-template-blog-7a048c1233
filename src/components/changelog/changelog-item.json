@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_changelog_changelog_items",
+  "info": {
+    "displayName": "Changelog Item",
+    "description": "Individual changelog item"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": ["feature", "improvement", "fix"],
+      "required": true
+    },
+    "category": {
+      "type": "string",
+      "required": true,
+      "maxLength": 50
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "text",
+      "required": false
+    }
+  }
+}
